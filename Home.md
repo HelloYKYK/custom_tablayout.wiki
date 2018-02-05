@@ -1,7 +1,9 @@
-复制了tablayout的源码进行了修改
-默认宽度为等于tab的文字宽度
-通过tabLayout.setIndicatorWidth(int dp)自定义indicator的宽度
-缺点是，indicator的动画变得不自然了
+# 可以自定义indicator宽度的tabLayout（自定义tabLayout指示器宽度）
+* 复制了tablayout的源码进行了修改
+* 默认宽度为等于tab的文字宽度
+* 通过tabLayout.setIndicatorWidth(int dp)自定义indicator的宽度
+
+> 缺点是，indicator的动画变得不自然了
  ``` private void updateIndicatorPosition() {
             final View selectedTitle = getChildAt(mSelectedPosition);
             int left, right;
