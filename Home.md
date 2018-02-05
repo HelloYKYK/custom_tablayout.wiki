@@ -4,7 +4,8 @@
 * 通过tabLayout.setIndicatorWidth(int dp)自定义indicator的宽度
 
 > 缺点是，indicator的动画变得不自然了
- ``` private void updateIndicatorPosition() {
+```java
+private void updateIndicatorPosition() {
             final View selectedTitle = getChildAt(mSelectedPosition);
             int left, right;
             if (selectedTitle != null && selectedTitle.getWidth() > 0) {
@@ -37,4 +38,9 @@
             setIndicatorPosition(left, right);
         }
 ```
-
+* 加入了自定义indicator宽度的方法：
+```java
+    public void  setIndicatorWidth(int dp) {
+        this.indecatorWidth =  DpAndPx.convertDpToPixel(dp);
+    }
+```
