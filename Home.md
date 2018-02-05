@@ -2,7 +2,7 @@
 默认宽度为等于tab的文字宽度
 通过tabLayout.setIndicatorWidth(int dp)自定义indicator的宽度
 缺点是，indicator的动画变得不自然了
- ` private void updateIndicatorPosition() {
+ ``` private void updateIndicatorPosition() {
             final View selectedTitle = getChildAt(mSelectedPosition);
             int left, right;
             if (selectedTitle != null && selectedTitle.getWidth() > 0) {
@@ -33,5 +33,6 @@
             }
 
             setIndicatorPosition(left, right);
-        }`
+        }
+```
 
